@@ -4,6 +4,8 @@
 
 📍 Gainesville, FL (Remote) · 📧 jhpritch@hotmail.com
 
+📄 [Résumé (PDF)](Pritchard-Resume-AI-Infrastructure.pdf)
+
 ---
 
 I help organizations run AI on their own terms — on their hardware, behind their firewall, under their control.
